@@ -6,7 +6,7 @@ Trang quản lý thông tin mã giảm giá:
 ## Technhical
 Apollo Client, VueJs, Typescript, Ant design, Mitter
 ## Access
-🛰 Truy cập page tại `https://studio.smileeye.edu.vn/coupon`</br>
+🛰 Truy cập page tại `https://studio.smileeye.edu.vn/coupon` </br>
 ⛱ Main component: `src/pages/coupon/index.vue` </br>
 ## Workflow
 🚀 Vòng đời của page được phân tích theo các phần sau:
@@ -25,3 +25,4 @@ Apollo Client, VueJs, Typescript, Ant design, Mitter
 🌈 Hiển thị thông tin của coupon. Phân trang, kích hoạt chỉnh sửa. <br/>
 🔥 Dữ liệu được lấy deep cache của apollo.
 > Chi tiết thêm về component: `src/components/coupon/CouponTable.vue`
+### Upsert Modal
